@@ -1,0 +1,72 @@
+{
+  "mark": "驱",
+  "kicker": "作战手册 · 第三梯队 01",
+  "title": "自驱型成长 · 作战手册",
+  "subtitle": "威廉·斯蒂克斯鲁德 / 奈德·约翰逊 · 自主作战训练 / 谁的问题谁扛 / 有限选择",
+  "description": "《自驱型成长》实战拆书：给一人多岗英语老师与二娃妈妈的自主作战训练。先问「这是谁的问题」，用两选一与顾问口吻逐步交还控制感，兼治家长包办与大人焦虑。",
+  "color": "#5d7a52",
+  "stats": [
+    "5 张作战页",
+    "顾问 / 两选一 / 控制感",
+    "Markdown + HTML + Mermaid",
+    "越小越要给支架"
+  ],
+  "hero": {
+    "eyebrow": "自主作战训练 · 练新兵不用督战",
+    "title": "先问「这是谁的问题」，再给两个选项",
+    "lead": "《自驱型成长》实战拆书——给一人多岗英语老师与二娃妈妈的控制感手册。退成顾问、给有限选择、先降自己的焦虑，让孩子逐步离开催促也能动。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制两选一话术卡",
+      "href": "#/page/content/02-choice-cards.md"
+    },
+    "cardTag": "自主作战训练",
+    "cardTitle": "两选一，不代劳",
+    "cardDesc": "年龄越小选项越具体；安全、时间与费用仍由大人守。你退成顾问，责任回到该负责的人手里。",
+    "points": [
+      "谁的问题谁扛",
+      "有限选择支架",
+      "非焦虑临在"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、三个概念、4 条两选一与顾问招式、避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 3 张图",
+      "title": "从督战到顾问作战图",
+      "desc": "谁的问题谁扛、控制感发动机、非焦虑临在。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "有限选择与顾问口吻卡",
+      "desc": "先问、两选一、顾问三句与四条处境线话术。",
+      "href": "content/02-choice-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 自主训练",
+      "title": "二娃/课堂/家长自主剧本",
+      "desc": "催着动改自己选、低龄有限支架、家长退成给选择。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "版本信息、第 1–7 章要点与实战改写边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"问题出现<br/>先问谁负责\"] --> B[\"两选一 + 摆利弊\"]\n  B --> C[\"孩子选 → 担后果<br/>没按预期一起改\"]\n  C --> D[\"大人守安全边界<br/>先降自己的焦虑\"]",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-choice-cards.md\">有限选择与顾问口吻卡</a>，今晚给二娃一次两选一并闭嘴等 10 秒；对固化老人仍按 <a href=\"https://jun864-runner.github.io/courage-to-be-disliked/\">第 1 本止耗</a> 与 <a href=\"https://jun864-runner.github.io/boundaries/\">第 8 本四闸</a>，不套顾问或家庭会议。",
+  "sidebarFoot": "自主作战训练手册 · 第 10 本<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《自驱型成长》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
